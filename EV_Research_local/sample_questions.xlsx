@@ -1,0 +1,102 @@
+Question
+Show all companies categorized as Tier 1 and Tier 1/2, and group them by EV Supply Chain Role.
+List the companies involved in Battery Pack activities and include their Category, Location, Product / Service, and Employment.
+Which companies are classified under Battery Cell, and which Primary OEMs are they linked to?
+Map the companies whose EV Supply Chain Role is Thermal Management, including their Location and Primary Facility Type.
+Which companies are tagged as Power Electronics, and what Product / Service do they provide?
+Show all Vehicle Assembly entities and summarize their Primary OEMs and Employment.
+List all companies with EV / Battery Relevant = Yes and provide their EV Supply Chain Role and Category.
+Which EV Supply Chain Roles have at least one company with EV / Battery Relevant = Yes? Provide the roles and the matching companies.
+Identify the set of Industry Groups represented among Battery Pack and Battery Cell companies.
+For each Category (Tier 2/3, Tier 1/2, Tier 1, OEM, OEM Supply Chain, OEM (Footprint), OEM Footprint), count how many companies are in the dataset.
+List all companies located in Troup County and include their Category, EV Supply Chain Role, and Employment.
+Which counties have the highest number of Tier 1 suppliers? Return the county counts and the top 5 counties.
+Show all companies located in Gwinnett County and include their Industry Group and Product / Service.
+Identify all companies in Hall County and list their Primary Facility Type and EV / Battery Relevant status.
+Which cities have both Tier 1 and Tier 2/3 companies present? Provide the city names and the matching companies.
+Find the counties that contain at least one Battery Pack company and list the Battery Pack companies in each county.
+Which county has the highest total Employment across all companies? Provide the county and the summed Employment.
+Compute total Employment by EV Supply Chain Role for companies located in Fulton County.
+List companies whose Location is reported as Georgia (or Georgia (facility presence)) and summarize their Category and EV Supply Chain Role.
+Show the distribution of companies by County for EV / Battery Relevant = Yes only.
+List all companies with Primary Facility Type = Headquarters (including North American Headquarters) and include their Location and Employment.
+Which companies have Primary Facility Type = R&D, and what EV Supply Chain Role are they associated with?
+Show all Manufacturing Plant (or Manufacturing plant) entries and group them by Industry Group.
+Among companies with Primary Facility Type containing 'Corporate operations', which ones are EV / Battery Relevant = Yes?
+Identify companies with Primary Facility Type containing both Engineering and Manufacturing, and list their Product / Service.
+For each Primary Facility Type, compute the average Employment.
+Which EV Supply Chain Role has the highest average Employment among Tier 1 suppliers?
+List Tier 2/3 suppliers with Employment >= 500 and provide their Location and Product / Service.
+Find Tier 1/2 companies with EV / Battery Relevant = Yes and show their Primary OEMs.
+Among Materials companies, which ones are EV / Battery Relevant = Yes versus Indirect? Provide counts and company lists.
+Which Industry Group has the largest number of companies in the dataset, and what are the top 3 Industry Groups by count?
+Within the Industry Group 'Electronic and Other Electrical Equipment and Components', list the companies and their EV Supply Chain Role.
+Within 'Rubber and Miscellaneous Plastic Products', which companies are EV / Battery Relevant = Yes?
+Show all companies whose EV Supply Chain Role is General Automotive but EV / Battery Relevant = Yes, and include Product / Service.
+Which companies are in the Charging Infrastructure role, and what is their Category and Location?
+List all companies linked to Hyundai Kia and include their Category, EV Supply Chain Role, and Location.
+Which companies are linked to Hyundai Motor Group, and what Products / Services do they provide?
+Identify suppliers linked to Rivian Automotive and show their Employment and Location.
+List all entries where Primary OEMs = Multiple OEMs and compute the median Employment for those entries.
+Which companies are linked to Mercedes-Benz USA LLC and what EV / Battery Relevant status do they have?
+Find the company (or companies) linked to SK Battery America and provide its EV Supply Chain Role and Location.
+List all companies linked to Club Car LLC and include their EV Supply Chain Role and Product / Service.
+Which companies are linked to Blue Bird or Blue Bird Corp., and what is their Primary Facility Type?
+Show all companies linked to Yamaha Motor Manufacturing Corp. and include Category, Location, and Employment.
+For each Primary OEM listed (excluding blanks), count how many companies are associated with it.
+Which Primary OEM has the highest total Employment across its associated companies (excluding blanks)?
+Identify any companies that supply to more than one OEM based on the Primary OEMs field (e.g., entries like 'Hyundai Kia Rivian') and list them.
+Among companies linked to 'Hyundai Kia Rivian', list their EV Supply Chain Role and Product / Service.
+Find all companies linked to Porsche Cars North America Inc. and provide their Location and Employment.
+Which OEM-linked entries are missing Supplier or Affiliation Type, and what are their Categories?
+Which 10 companies have the highest Employment, and what are their Categories and Locations?
+Which 10 companies have the lowest Employment, and what are their EV Supply Chain Roles?
+Among EV / Battery Relevant = Yes companies, which company has the highest Employment and what is its Product / Service?
+Compare total Employment between EV / Battery Relevant groups (Yes vs Indirect vs No).
+For each EV Supply Chain Role, calculate total Employment and identify the top 3 roles by total Employment.
+Within Tier 1 suppliers, what is the Employment range (min and max) and which companies correspond to those extremes?
+Within Tier 2/3 suppliers, what is the average Employment by Industry Group?
+Which counties have the highest total Employment among Tier 1 suppliers only?
+In Gwinnett County, which company has the highest Employment and what is its EV Supply Chain Role?
+Among companies with Primary Facility Type = R&D, which one has the highest Employment and what is its Location?
+List all companies with Employment between 200 and 500 (inclusive) that are EV / Battery Relevant = Yes.
+Which Industry Group has the highest total Employment across all companies?
+For each Category, compute the average Employment and identify which Category has the highest average.
+Identify companies with Employment >= 10,000 and list their Category and Classification Method.
+Among OEM categories (OEM, OEM Supply Chain, OEM Footprint, OEM (Footprint)), which has the highest total Employment?
+Which EV Supply Chain Role is most concentrated in a single county (i.e., the role where one county contains the largest share of that role's companies)?
+Identify EV Supply Chain Roles that have only one company in the dataset, and list the company for each such role.
+Which counties have the fewest companies overall (excluding rows with Location = Georgia)? Provide the bottom 5 counties by company count.
+For Tier 1 suppliers, identify any counties that have only one Tier 1 supplier and name that supplier.
+Identify any companies that appear multiple times in the dataset, and for each, list the distinct EV Supply Chain Roles recorded.
+For the company 'ZF Gainesville LLC', list all rows and compare their Categories, EV Supply Chain Roles, and Locations.
+For the company 'Novelis Inc.', list the different Locations and Primary Facility Types recorded.
+For the company 'Sewon America Inc.', list each recorded Product / Service and the associated Location.
+Which Industry Groups have both Tier 1 and Tier 2/3 suppliers present? Provide the Industry Group names.
+Within Materials companies, which county has the highest number of Materials entries, and what are the companies?
+Which counties have Battery Pack or Battery Cell activity, and how many companies are in each of those roles per county?
+Identify companies marked as EV / Battery Relevant = No but still categorized as Tier 1 or Tier 1/2; list them with their Product / Service.
+Which Supplier or Affiliation Type categories exist in the dataset, and how many companies fall under each?
+Among entries with Supplier or Affiliation Type = Original Equipment Manufacturer, what EV Supply Chain Roles are represented?
+Which companies have missing Primary OEMs, and what EV Supply Chain Role do they have?
+List all companies whose Product / Service text mentions 'lithium' and include their EV Supply Chain Role and Location.
+Which companies are described as a recycler in Product / Service, and what are their Categories?
+Find companies whose Product / Service mentions 'wiring harness' or 'wire harness' and provide their Primary OEMs.
+Which companies mention 'connectors' in Product / Service, and what is their EV / Battery Relevant status?
+Identify companies whose Product / Service mentions 'thermal' and list their EV Supply Chain Role and Primary Facility Type.
+List companies whose Product / Service mentions 'powder coatings' and include their Category and Location.
+Which companies mention 'sensors' in Product / Service, and what EV Supply Chain Role are they assigned?
+For each Classification Method, count the number of companies and list the top 5 companies by Employment within each method.
+Identify entries classified as 'Public OEM footprint / supplier listing' and summarize their Categories and EV / Battery Relevant status.
+Which companies are classified as Direct Manufacturer, and what EV Supply Chain Roles do they cover?
+Among companies classified as Supplier, which EV Supply Chain Role appears most frequently?
+Find any companies where Category indicates an OEM-related class (starts with 'OEM') but Supplier or Affiliation Type is not filled; list those companies.
+According to the Methodology sheet, what is the minimum employment threshold used to include companies in this dataset?
+According to the Definitions sheet, how is the Location field formatted and how are City values standardized?
+According to the Definitions sheet, what controlled vocabulary is used for EV Supply Chain Role (list the roles mentioned in the definition)?
+List all companies in Category = OEM Footprint and provide their Employment and EV Supply Chain Role.
+Which companies have Primary Facility Type = Regional corporate operations, and what are their Categories and Locations?
+Among EV / Battery Relevant = Yes companies, which Industry Groups are represented and how many companies are in each?
+Within Tier 1 suppliers, identify companies in 'Electronic and Other Electrical Equipment and Components' and list their Product / Service.
+According to the Methodology sheet, how are supply chain tiers assigned (what approach is described)?
+
